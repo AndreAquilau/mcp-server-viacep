@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "viacep": {
+      "command": "node",
+      "args": [
+        "/home/ryzen/Projects/MCP/mcp-server-viacep/index.js"
+      ],
+      "trust": true
+    }
+  }
+}
